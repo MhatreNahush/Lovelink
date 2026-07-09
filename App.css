@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe0ec, #fff7fb);
+  color: #3a2430;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.card,
+.wideCard {
+  background: white;
+  border-radius: 28px;
+  padding: 30px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 15px 35px rgba(166, 57, 112, 0.2);
+  text-align: center;
+}
+
+.wideCard {
+  max-width: 850px;
+}
+
+h1 {
+  color: #d63384;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #b12a6b;
+}
+
+p {
+  line-height: 1.5;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #e7b8d1;
+  border-radius: 14px;
+  font-size: 15px;
+}
+
+button {
+  background: #d63384;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  margin: 8px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #b3266e;
+}
+
+.secondary {
+  background: #f3a8ca;
+}
+
+.secondary:hover {
+  background: #dd84b0;
+}
+
+.divider {
+  margin: 18px 0;
+  color: #9b5d7a;
+}
+
+.message {
+  color: #c9184a;
+  font-weight: bold;
+}
+
+.codeBox {
+  background: #fff0f6;
+  border: 2px dashed #d63384;
+  padding: 15px;
+  border-radius: 18px;
+  margin: 20px 0;
+}
+
+.codeBox h2 {
+  letter-spacing: 2px;
+}
+
+.question {
+  background: #fff5fa;
+  margin: 18px 0;
+  padding: 18px;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.options button {
+  background: white;
+  color: #d63384;
+  border: 1px solid #d63384;
+}
+
+.options button.selected {
+  background: #d63384;
+  color: white;
+}
+
+.resultsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.giftCard {
+  background: #fff0f6;
+  padding: 20px;
+  border-radius: 22px;
+  text-align: left;
+}
+
+@media (max-width: 700px) {
+  .resultsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .options {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
